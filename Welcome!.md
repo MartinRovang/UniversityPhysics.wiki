@@ -1,0 +1,1 @@
+Here is some of my work that i have done in my physics bachelor.
